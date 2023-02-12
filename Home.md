@@ -1,4 +1,4 @@
-![JReleaser Banner](https://raw.githubusercontent.com/jreleaser/jreleaser/main/src/media/banner_2100x500.png)
+<img src="https://raw.githubusercontent.com/jreleaser/jreleaser/main/src/media/banner.png" alt="JReleaser" width="400"/>
 
 Release Java and non-Java projects quickly and easily with [JReleaser](https://jreleaser.org)!
 
