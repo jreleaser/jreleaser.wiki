@@ -38,7 +38,7 @@ These binaries provide their own Java runtime.
 
 * [jreleaser-installer-1.4.0-osx-x86_64.pkg](https://github.com/jreleaser/jreleaser/releases/download/v1.4.0/jreleaser-installer-1.4.0-osx-x86_64.pkg) ([asc](https://github.com/jreleaser/jreleaser/releases/download/v1.4.0/jreleaser-installer-1.4.0-osx-x86_64.pkg.asc))
 sha256:`78e670cd95f5c9dfcabd90e2609a1f07a0b256d828efdccc66b840cf8e7841cd`
-* [jreleaser-installer-1.4.0-1_amd64.deb](https://github.com/jreleaser/jreleaser/releases/download/v1.4.0/jreleaser-installer-1.4.0-1_amd64.deb) ([asc](https://github.com/jreleaser/jreleaser/releases/download/v1.4.0/jreleaser-installer-1.4.0-1_amd64.deb.asc))
+* [jreleaser-installer-1.4.0-1_amd64.deb](https://github.com/jreleaser/jreleaser/releases/download/v1.4.0/jreleaser-installer_1.4.0-1_amd64.deb) ([asc](https://github.com/jreleaser/jreleaser/releases/download/v1.4.0/jreleaser-installer_1.4.0-1_amd64.deb.asc))
 sha256:`928a74f620694fa6165e6153855f5577814f26579a32a67e6473914f03a7f4ac`
 * [jreleaser-installer-1.4.0-1.x86_64.rpm](https://github.com/jreleaser/jreleaser/releases/download/v1.4.0/jreleaser-installer-1.4.0-1.x86_64.rpm) ([asc](https://github.com/jreleaser/jreleaser/releases/download/v1.4.0/jreleaser-installer-1.4.0-1.x86_64.rpm.asc))
 sha256:`a601c7a3aed26b057a581c6b186a9a160e0b28ea4340d0648b13e7761405d3ce`
