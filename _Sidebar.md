@@ -1,5 +1,5 @@
 ### Releases
 
-- [JReleaser early-access](https://github.com/jreleaser/jreleaser/wiki/Release-early-access)
+- [Releases](https://github.com/jreleaser/jreleaser/wiki/Releases)
 
 
