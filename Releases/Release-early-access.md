@@ -1,4 +1,4 @@
-Published: 2023-02-21T20:51:52.564195225Z
+Published: 2023-02-25T17:57:32.739155279Z
 
 ## Release Notes
 
@@ -11,13 +11,13 @@ Published: 2023-02-21T20:51:52.564195225Z
 These binaries require an external Java runtime.
 
 * [jreleaser-early-access.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-early-access.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-early-access.zip.asc)) **Requires Java 8+**
-  sha256:`692f02b10aa650b5f9f01e1c21ebbf6b0f5ead4af0a17daaed158e92a8bab753`
+  sha256:`d960e73a61ba4ee3ee14ad4bf60db8d5180dbd9ecd2939c25468d8276aa0b2fc`
 * [jreleaser-early-access.tar](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-early-access.tar) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-early-access.tar.asc)) **Requires Java 8+**
-  sha256:`24e44800791f7422388dfe673fd9c939787ac1ef5da78b5feca735b0aa474390`
+  sha256:`e531d4ed0010b1a44c8049682b976b6fca21e53c21736ac2d3efe5259b0604a2`
 * [jreleaser-ant-tasks-early-access.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-ant-tasks-early-access.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-ant-tasks-early-access.zip.asc)) **Requires Java 8+**
-  sha256:`a6cd64dc9eb7f25cc2f5e7d9ea2d6ff09e0da7d9067764bf0ddd1436c69e54b1`
+  sha256:`ec67dc6ff104b383709d71cd1dfe9294e9786f35a5e98df1b6ab150655331675`
 * [jreleaser-tool-provider-early-access.jar](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-tool-provider-early-access.jar) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-tool-provider-early-access.jar.asc)) **Requires Java 11+**
-  sha256:`aba7efd8242217c6a9591c912da09b21c59e203057cde94e6191339f887d88de`
+  sha256:`293b544fe3169b0c42ed7451cb653062e4cd3e6a66110fe4cb8de5ec96fd0677`
 
 ### ☕️ Bundled Java Runtimes
 
@@ -25,36 +25,36 @@ These binaries provide their own Java runtime.
 
 |Platform              | Artifact |
 | -------------------- | -------- |
-| MacOS x86_64         | [jreleaser-standalone-early-access-osx-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-osx-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-osx-x86_64.zip.asc))<br/>sha256:`34b3fa809dfd19ba17f141327f7fe9f367761ea3c4a0824d0e65dfb5905f21a8` |
-| MacOS Arm64          | [jreleaser-standalone-early-access-osx-aarch64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-osx-aarch64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-osx-aarch64.zip.asc))<br/>sha256:`02f46d6dd2a08c37cb6a2b4d13a193773658421e4754fef63f6ddb9b711d9e90` |
-| Linux x86_64 (musl)  | [jreleaser-standalone-early-access-linux_musl-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux_musl-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux_musl-x86_64.zip.asc))<br/>sha256:`ae80bc6d30ad04998730ff7c851b8c137a70c15e8bcf17b99195d71cddf47f96` |
-| Linux Arm64 (musl)   | [jreleaser-standalone-early-access-linux_musl-aarch64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux_musl-aarch64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux_musl-aarch64.zip.asc))<br/>sha256:`e61cbd584f6f046fb5d6e3325371da1c092ee045916117af5272825098d31aee` |
-| Linux x86_64 (glibc) | [jreleaser-standalone-early-access-linux-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux-x86_64.zip.asc))<br/>sha256:`1ad5e1a8f682395f8815f41e58d697dd997af453b9bf5ffce7c0d76f764f29c0` |
-| Linux Arm64 (glibc)  | [jreleaser-standalone-early-access-linux-aarch64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux-aarch64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux-aarch64.zip.asc))<br/>sha256:`465f8ab2f6166aa6bfaaa44a49337513a96d6c809b68f27b5e840be65530e623` |
-| Windows x86_64       | [jreleaser-standalone-early-access-windows-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-windows-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-windows-x86_64.zip.asc))<br/>sha256:`25dd93236e8396ddbf742440d637101d08ec13cdb845c1ebb598c0d9b990f849` |
-| Windows Arm64        | [jreleaser-standalone-early-access-windows-aarch64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-windows-aarch64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-windows-aarch64.zip.asc))<br/>sha256:`dc3dc6e5783924f02111b8608ed84047a3aabf14056b0d0a650baccf4a7205fd` |
+| MacOS x86_64         | [jreleaser-standalone-early-access-osx-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-osx-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-osx-x86_64.zip.asc))<br/>sha256:`0add4c4f50e27543d7d3d7697dd81b9f8401f4d98c799a12954044f1fc73982f` |
+| MacOS Arm64          | [jreleaser-standalone-early-access-osx-aarch64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-osx-aarch64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-osx-aarch64.zip.asc))<br/>sha256:`fb28b470dd017d58aa7d394cf6cca60c1bd67c1b52cc1cdd8f9e3bb09fa7b7bd` |
+| Linux x86_64 (musl)  | [jreleaser-standalone-early-access-linux_musl-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux_musl-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux_musl-x86_64.zip.asc))<br/>sha256:`7eae020faa9fdd9619f80bd141beecadf221fd586b66da1abee5ecd9d0748abc` |
+| Linux Arm64 (musl)   | [jreleaser-standalone-early-access-linux_musl-aarch64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux_musl-aarch64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux_musl-aarch64.zip.asc))<br/>sha256:`6e7de10fcaf446dc8122a6b70d8d8b849a17f1d2d4877c70aa72919f35586810` |
+| Linux x86_64 (glibc) | [jreleaser-standalone-early-access-linux-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux-x86_64.zip.asc))<br/>sha256:`eaf4d2f71c8c0c650d15ce872696c9ff36171e4b85ead940c871807860bf9514` |
+| Linux Arm64 (glibc)  | [jreleaser-standalone-early-access-linux-aarch64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux-aarch64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-linux-aarch64.zip.asc))<br/>sha256:`0daf840cd5640978234ed34ad0aa372e11a2e27fe288868928316e4fe1e47bed` |
+| Windows x86_64       | [jreleaser-standalone-early-access-windows-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-windows-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-windows-x86_64.zip.asc))<br/>sha256:`5cebbad8c5a83e106558d71d077d17c5acbca5c21fae820506227221a2fe8e60` |
+| Windows Arm64        | [jreleaser-standalone-early-access-windows-aarch64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-windows-aarch64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-standalone-early-access-windows-aarch64.zip.asc))<br/>sha256:`620478da42f391747b458e8923628324ce7a2e1bc54ce5e204c6e335edd7e552` |
 
 ### 📦 Installers
 
 These binaries provide their own Java runtime.
 
 * [jreleaser-installer-early-access-osx-x86_64.pkg](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-installer-early-access-osx-x86_64.pkg) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-installer-early-access-osx-x86_64.pkg.asc))
-  sha256:`14235c16aafdb978d1ca37d2fae5ce01c6ce174b6562cd96099baa0934b204cb`
+  sha256:`509ce214ca9f843070e68cc69970d8ac9e6eb5cfb8f09f7d6a4399accb6e7af5`
 * [jreleaser-installer_early-access-1_amd64.deb](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-installer_early-access-1_amd64.deb) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-installer_early-access-1_amd64.deb.asc))
-  sha256:`627a683a29b817d1dc7f98431f35c5dafe8ade3843e142159aa83e67f8ee0419`
+  sha256:`2643ec6444a84bff1ffa2fb3dc4bc6adb8a5a97ee56bfb1846684deb560d1200`
 * [jreleaser-installer-early-access-1.x86_64.rpm](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-installer-early-access-1.x86_64.rpm) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-installer-early-access-1.x86_64.rpm.asc))
-  sha256:`cd09061eb4bef1ea0fd3bfafdf61f3230a66737909f8d5508171231bb98e7f1f`
+  sha256:`75c0f8c15720f02b55c49e79af528dda5fac07e46f1ae95043e212c03a7f05e5`
 * [jreleaser-installer-early-access-windows-x86_64.msi](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-installer-early-access-windows-x86_64.msi) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-installer-early-access-windows-x86_64.msi.asc))
-  sha256:`d0cb18713209bca7c7b5c3c20b9a58ee8a2c5574e5f426e0f088a0721623e980`
+  sha256:`826828e2d54ff9e4b229f31f9439e67d5025263e484ab802d0dad5a011ea68fd`
 
 ### 💻 Native Executables
 
 * [jreleaser-native-early-access-osx-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-native-early-access-osx-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-native-early-access-osx-x86_64.zip.asc))
-  sha256:`aeab4735a36faa938cc262a1909fb5d053a5bbe4ce5b0da9099a3c2d357743d5`
+  sha256:`5089aa77bd0ecccdb5bd8665238d9bc3aa54b05031b59fb26aed8fd6874bf37c`
 * [jreleaser-native-early-access-linux-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-native-early-access-linux-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-native-early-access-linux-x86_64.zip.asc))
-  sha256:`8bb49931ba12f48177919251460e9dd599204244496879c054f24d3838f5bd10`
+  sha256:`cc343b0d7ce2d64b72e2174fef14ab18dab773de9ae19f4a6220ceaab3711174`
 * [jreleaser-native-early-access-windows-x86_64.zip](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-native-early-access-windows-x86_64.zip) ([asc](https://github.com/jreleaser/jreleaser/releases/download/early-access/jreleaser-native-early-access-windows-x86_64.zip.asc))
-  sha256:`c19fa69c95b2673003104d2c7d525bbfe3b857a45bb0d12f5dfe42fe3ba6ba42`
+  sha256:`64c05288e08e1d4ecac248770e3452b43cefc6597730fe0337ab925b79770584`
 
 ## Verify Provenance
 
