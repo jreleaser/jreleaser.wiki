@@ -72,7 +72,7 @@ These binaries provide their own Java runtime.
 
 ```sh
 $ slsa-verifier verify-artifact jreleaser-1.5.1.zip \
-   --provenance-path jreleaser-all-1.5.1.intoto.jsonl \
+   --provenance-path jreleaser-all-v1.5.1.intoto.jsonl \
    --source-uri github.com/jreleaser/jreleaser
 Verified signature against tlog entry index 8865454 at URL: https://rekor.sigstore.dev/api/v1/log/entries/24296fb24b8ad77acceaa92d35076867e961260048db8f9ee7726329e5a14ae3a6cfd678aeacad11
 Verified build using builder https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v1.4.0 at commit caa516c7c52ca72a352f97e4153334080f8b7f43
