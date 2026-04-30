@@ -1,6 +1,7 @@
 [⬅️ to main page](https://github.com/jreleaser/jreleaser/wiki)
 
 * [JReleaser early-access](https://github.com/jreleaser/jreleaser/wiki/Release-early-access)
+* [JReleaser v1.24.0](https://github.com/jreleaser/jreleaser/wiki/Release-v1.24.0)
 * [JReleaser v1.23.0](https://github.com/jreleaser/jreleaser/wiki/Release-v1.23.0)
 * [JReleaser v1.22.0](https://github.com/jreleaser/jreleaser/wiki/Release-v1.22.0)
 * [JReleaser v1.21.0](https://github.com/jreleaser/jreleaser/wiki/Release-v1.21.0)
